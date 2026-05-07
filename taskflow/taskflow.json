@@ -1,0 +1,198 @@
+{
+  "users": [
+    {
+      "id": 1778089548703,
+      "name": "Jagadeesh",
+      "email": "jagadeeshbugude9@gmail.com",
+      "password": "$2a$10$2aa3dK3xYeeYM9XPf0uGnuxASNnmRZOquWze3G7QMRg5reo3S1Egq",
+      "role": "admin",
+      "created_at": "2026-05-06T17:45:48.703Z"
+    },
+    {
+      "id": 1778132064476,
+      "name": "Jagadeesh",
+      "email": "bugudejagdi@gmail.com",
+      "password": "$2a$10$PEoi.b60Rw8UPMQEmzsVa.I2TSqEq.iCOAvKayGOxcraYNLh3mTtm",
+      "role": "member",
+      "created_at": "2026-05-07T05:34:24.476Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": 1001,
+      "name": "TaskFlow Web App",
+      "description": "Building the main TaskFlow application with dashboard and task management",
+      "owner_id": 1778089548703,
+      "status": "active",
+      "created_at": "2026-05-01T09:00:00.000Z"
+    },
+    {
+      "id": 1002,
+      "name": "Mobile App Design",
+      "description": "UI/UX design for the TaskFlow mobile application",
+      "owner_id": 1778089548703,
+      "status": "active",
+      "created_at": "2026-05-02T10:00:00.000Z"
+    },
+    {
+      "id": 1003,
+      "name": "API Integration",
+      "description": "Integrate third party APIs and payment gateway",
+      "owner_id": 1778089548703,
+      "status": "active",
+      "created_at": "2026-05-03T11:00:00.000Z"
+    }
+  ],
+  "projectMembers": [
+    {
+      "project_id": 1001,
+      "user_id": 1778089548703,
+      "role": "admin",
+      "joined_at": "2026-05-01T09:00:00.000Z"
+    },
+    {
+      "project_id": 1002,
+      "user_id": 1778089548703,
+      "role": "admin",
+      "joined_at": "2026-05-02T10:00:00.000Z"
+    },
+    {
+      "project_id": 1003,
+      "user_id": 1778089548703,
+      "role": "admin",
+      "joined_at": "2026-05-03T11:00:00.000Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 2001,
+      "title": "Setup project structure",
+      "description": "Initialize the project with proper folder structure and dependencies",
+      "project_id": 1001,
+      "assignee_id": 1778089548703,
+      "creator_id": 1778089548703,
+      "status": "done",
+      "priority": "high",
+      "due_date": "2026-05-03T00:00:00.000Z",
+      "created_at": "2026-05-01T09:00:00.000Z",
+      "updated_at": "2026-05-03T09:00:00.000Z"
+    },
+    {
+      "id": 2002,
+      "title": "Build authentication system",
+      "description": "Login, signup and JWT token management",
+      "project_id": 1001,
+      "assignee_id": 1778089548703,
+      "creator_id": 1778089548703,
+      "status": "done",
+      "priority": "urgent",
+      "due_date": "2026-05-05T00:00:00.000Z",
+      "created_at": "2026-05-01T10:00:00.000Z",
+      "updated_at": "2026-05-05T10:00:00.000Z"
+    },
+    {
+      "id": 2003,
+      "title": "Create dashboard UI",
+      "description": "Design and build the main dashboard with stats and charts",
+      "project_id": 1001,
+      "assignee_id": 1778089548703,
+      "creator_id": 1778089548703,
+      "status": "done",
+      "priority": "high",
+      "due_date": "2026-05-08T00:00:00.000Z",
+      "created_at": "2026-05-02T09:00:00.000Z",
+      "updated_at": "2026-05-07T05:44:35.107Z"
+    },
+    {
+      "id": 2004,
+      "title": "Fix dashboard API route",
+      "description": "Add missing /api/dashboard endpoint to server.js",
+      "project_id": 1001,
+      "assignee_id": 1778089548703,
+      "creator_id": 1778089548703,
+      "status": "done",
+      "priority": "urgent",
+      "due_date": "2026-05-07T00:00:00.000Z",
+      "created_at": "2026-05-06T17:00:00.000Z",
+      "updated_at": "2026-05-07T10:00:00.000Z"
+    },
+    {
+      "id": 2005,
+      "title": "Design mobile wireframes",
+      "description": "Create wireframes for all main screens of the mobile app",
+      "project_id": 1002,
+      "assignee_id": 1778089548703,
+      "creator_id": 1778089548703,
+      "status": "done",
+      "priority": "medium",
+      "due_date": "2026-05-10T00:00:00.000Z",
+      "created_at": "2026-05-02T11:00:00.000Z",
+      "updated_at": "2026-05-07T05:43:47.629Z"
+    },
+    {
+      "id": 2006,
+      "title": "Design login and signup screens",
+      "description": "Create pixel perfect designs for auth screens",
+      "project_id": 1002,
+      "assignee_id": 1778089548703,
+      "creator_id": 1778089548703,
+      "status": "done",
+      "priority": "high",
+      "due_date": "2026-05-09T00:00:00.000Z",
+      "created_at": "2026-05-03T09:00:00.000Z",
+      "updated_at": "2026-05-07T05:43:40.520Z"
+    },
+    {
+      "id": 2007,
+      "title": "Integrate payment gateway",
+      "description": "Add Stripe payment integration for subscription plans",
+      "project_id": 1003,
+      "assignee_id": 1778089548703,
+      "creator_id": 1778089548703,
+      "status": "done",
+      "priority": "urgent",
+      "due_date": "2026-05-06T00:00:00.000Z",
+      "created_at": "2026-05-03T12:00:00.000Z",
+      "updated_at": "2026-05-07T05:41:30.864Z"
+    },
+    {
+      "id": 2008,
+      "title": "Write API documentation",
+      "description": "Document all REST API endpoints with examples",
+      "project_id": 1003,
+      "assignee_id": 1778089548703,
+      "creator_id": 1778089548703,
+      "status": "done",
+      "priority": "medium",
+      "due_date": "2026-05-12T00:00:00.000Z",
+      "created_at": "2026-05-04T09:00:00.000Z",
+      "updated_at": "2026-05-07T05:41:39.232Z"
+    },
+    {
+      "id": 2009,
+      "title": "Setup CI/CD pipeline",
+      "description": "Configure GitHub Actions for automated testing and deployment",
+      "project_id": 1001,
+      "assignee_id": 1778089548703,
+      "creator_id": 1778089548703,
+      "status": "done",
+      "priority": "low",
+      "due_date": "2026-05-15T00:00:00.000Z",
+      "created_at": "2026-05-05T09:00:00.000Z",
+      "updated_at": "2026-05-07T05:44:50.231Z"
+    },
+    {
+      "id": 2010,
+      "title": "Performance optimization",
+      "description": "Optimize database queries and frontend load time",
+      "project_id": 1001,
+      "assignee_id": 1778089548703,
+      "creator_id": 1778089548703,
+      "status": "done",
+      "priority": "medium",
+      "due_date": "2026-05-20T00:00:00.000Z",
+      "created_at": "2026-05-05T10:00:00.000Z",
+      "updated_at": "2026-05-07T05:44:42.408Z"
+    }
+  ]
+}
